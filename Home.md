@@ -1,1 +1,5 @@
-Welcome to the dotmanager wiki!
+* Installation
+* Command line interface
+* Example configurations
+* Tips
+* Troubleshooting
