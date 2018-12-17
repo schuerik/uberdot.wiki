@@ -8,7 +8,7 @@ dotmanager.py [--directory DIRECTORY] [-d] [--dui] [-f] [-m] [--option KEY=VAL [
 
 There are 5 modes of which you have to specify exactly one:
 
-| Mode                | Description                                                                                       |
+| Mode                | Description                                                                                   |
 |---------------------|-----------------------------------------------------------------------------------------------|
 | -h, --help          | Shows a short help message with all options and modes and exits                               |
 | --version           | Shows the version of dotmanager and exits                                                     |
