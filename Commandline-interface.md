@@ -2,8 +2,8 @@ This document explains all commandline options in detail.
 
 The general syntax is:
 ```
-dotmanager.py [--directory DIRECTORY] [-d] [--dui] [-f] [-m] [--option KEY=VAL [KEY=VAL ...]] [--parent PARENT]
-              [-p] [--save SAVE] [--superforce] [-v] (-h | -i | -u | -s | --version) [profiles [profiles ...]]
+dotmgr.py [--directory DIRECTORY] [-d] [--dui] [-f] [-m] [--option KEY=VAL [KEY=VAL ...]] [--parent PARENT]
+          [-p] [--save SAVE] [--superforce] [-v] (-h | -i | -u | -s | --version) [profiles [profiles ...]]
 ```
 
 There are 5 modes of which you have to specify exactly one:
