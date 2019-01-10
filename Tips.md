@@ -4,10 +4,10 @@ If you use encrypted dotfiles you should really set the password in your `dotman
 # Create aliases for Dotmanager
 You should create aliases for Dotmanager in your favourite shell so you can access it from everywhere. For example:
 ``` bash
-alias dot = ~/repos/dotmanager/dotmanager.py
-alias dup = ~/repos/dotmanager/dotmanager.py -i  # Update profiles
-alias drm = ~/repos/dotmanager/dotmanager.py -u  # Remove profiles
-alias dls = ~/repos/dotmanager/dotmanager.py -s  # List installed profiles
+alias dot = ~/repos/dotmanager/dotmgr.py
+alias dup = ~/repos/dotmanager/dotmgr.py -i  # Update profiles
+alias drm = ~/repos/dotmanager/dotmgr.py -u  # Remove profiles
+alias dls = ~/repos/dotmanager/dotmgr.py -s  # List installed profiles
 ```
 
 # Organizing profiles
