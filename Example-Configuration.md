@@ -51,7 +51,7 @@ class Laptop(Profile):
         # Wifi profiles
         cd("system-connections")
         opt(permission=600)
-        links("wifi-(.+).gpg", replace=r"\1", decrypt=True)
+        links("wifi-(.+).gpg", replace=r"\1", encrypted=True)
 
 
 # This an asus laptop of mine
