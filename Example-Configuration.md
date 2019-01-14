@@ -1,5 +1,6 @@
-This is an example of a more complex configuration that tries to show of the features of dotmanager and what you 
-can achieve with inheritance. It's a variation of a setup I'm using for over a half year now. The tags that I defined have the following semantics:
+This is an example of a more complex configuration that tries to show of most features of dotmanager and what you 
+could achieve with inheritance. It's a variation of a setup I'm using for over a half year now. 
+The tags that I defined have the following semantics:
 * **arch:** An Arch linux based distribution is installed
 * **antergos:** An Arch linux based distribution is installed
 * **debian:** An Debian based distribution is installed
@@ -54,7 +55,7 @@ class Laptop(Profile):
         links("wifi-(.+).gpg", replace=r"\1", encrypted=True)
 
 
-# This an asus laptop of mine
+# This is an asus laptop of mine
 class Asus(Private):
     def generate(self):
         tags("asus", "small", "laptop")
@@ -62,7 +63,7 @@ class Asus(Private):
         subprof("Laptop")
 
 
-# This an thinkpad laptop of mine
+# This is an thinkpad laptop of mine
 class Thinkpad(Private):
     def generate(self):
         tags("thinkpad", "small", "laptop")  
@@ -71,7 +72,7 @@ class Thinkpad(Private):
         link("alsa-base.conf", directory="/etc/modprobe.d/")
 
 
-# This my device at the office
+# This is my device at the office
 class Office(Main):
     def generate(self):
         tags("office")
@@ -92,7 +93,7 @@ class Server(Profile):
         subprof("Git", "Bash", "Vim")
 ```
 
-At last there are the profiles for the individual programs that I called as subprofiles above. The most of the links are defined here.
+At last there are the profiles for the individual programs that I called as subprofiles above. Most of the links are defined here.
 ``` python
 class Bash(Profile):
     def generate(self):
@@ -177,5 +178,4 @@ class Radicale(Profile):
         link("radicale_log.conf", name="radicale/log_config")
         link("radicale.service", directory="systemd/user")
 ```
-You could argue that some programs doesn't need an extra profile like `Polybar` and `Rofi` because those would have fit in `I3` as well. They are called only by `I3` anyway! It's fine to do so, however by encapsulating their configs in
-their own profile you increase the re-usability of a configuration. 
+You could argue that some programs doesn't need an extra profile like `Polybar` and `Rofi` because those would have fit in `I3` as well. It's fine to do so, however by encapsulating their configs in their own profile you increase the re-usability of a configuration. 
